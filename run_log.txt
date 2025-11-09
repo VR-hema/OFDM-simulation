@@ -1,0 +1,13 @@
+STDOUT:\nSNR=0 dB, BER=4.993e-01
+SNR=2 dB, BER=5.004e-01
+SNR=4 dB, BER=4.996e-01
+SNR=6 dB, BER=5.018e-01
+SNR=8 dB, BER=5.010e-01
+SNR=10 dB, BER=4.990e-01
+SNR=12 dB, BER=4.990e-01
+SNR=14 dB, BER=5.000e-01
+SNR=16 dB, BER=4.983e-01
+SNR=18 dB, BER=4.983e-01
+SNR=20 dB, BER=4.982e-01
+\nSaved results in ofdm_project_results/ (BER plot, constellation, summary).
+\nSTDERR:\n
